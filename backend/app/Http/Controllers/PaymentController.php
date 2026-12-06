@@ -162,7 +162,7 @@ class PaymentController extends Controller
         try {
             $initialization = $this->paystack->initializeTransaction([
                 'amount' => $request->amount * 100, // Paystack uses kobo
-                'email' => $user->email ?? $user->phone.'@metrodrop.app',
+                'email' => $user->email ?? $user->phone.'@parcelrun.app',
                 'reference' => 'WD'.rand(1000, 9999).time(),
                 'metadata' => [
                     'user_id' => $user->id,

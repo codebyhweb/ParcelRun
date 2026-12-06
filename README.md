@@ -1,4 +1,4 @@
-# MetroDrop
+# ParcelRun
 
 > Logistics and delivery dispatch — Flutter client + PHP API.
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-MetroDrop handles last-mile delivery: customers create a delivery, riders accept and progress it, and the
+ParcelRun handles last-mile delivery: customers create a delivery, riders accept and progress it, and the
 backend tracks state and fares. The rider app is Flutter; the API is PHP with a separately deployed
 dispatch service.
 
@@ -30,7 +30,7 @@ dispatch service.
 ## Project Structure
 
 ```
-metrodrop/
+parcelrun/
 ├── frontend/` — Flutter app
 ├── `backend/` — PHP API
 ├── `.github/` — deploy recipe and CI
@@ -39,7 +39,7 @@ metrodrop/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/metrodrop
+git clone https://github.com/codebyhweb/parcelrun
 ```
 
 ```

@@ -65,7 +65,7 @@ class _InterstateTicketScreenState extends State<InterstateTicketScreen>
         final result = await ImageGallerySaverPlus.saveImage(
           image,
           quality: 100,
-          name: "metrodrop_ticket_${DateTime.now().millisecondsSinceEpoch}",
+          name: "parcelrun_ticket_${DateTime.now().millisecondsSinceEpoch}",
         );
         if (mounted) {
           if (result['isSuccess']) {
@@ -98,7 +98,7 @@ class _InterstateTicketScreenState extends State<InterstateTicketScreen>
 
         await Share.shareXFiles([
           XFile(imagePath.path),
-        ], text: 'Here is my MetroDrop Interstate Bus Ticket!');
+        ], text: 'Here is my ParcelRun Interstate Bus Ticket!');
       }
     } catch (e) {
       if (mounted) MessageService.error(context, 'Error sharing ticket.');

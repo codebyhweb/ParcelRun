@@ -87,7 +87,7 @@ class BecomeDriverScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 10),
                           Text(
-                            'Join the MetroDrop ecosystem and become a partner today.',
+                            'Join the ParcelRun ecosystem and become a partner today.',
                             style: GoogleFonts.plusJakartaSans(
                               color: Colors.white70,
                               fontSize: 16,

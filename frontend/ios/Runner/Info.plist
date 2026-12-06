@@ -67,12 +67,12 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>MetroDrop needs access to your location to provide accurate pickup and delivery services.</string>
+	<string>ParcelRun needs access to your location to provide accurate pickup and delivery services.</string>
 	<key>NSLocationAlwaysUsageDescription</key>
-	<string>MetroDrop needs access to your location to provide accurate pickup and delivery services even in the background.</string>
+	<string>ParcelRun needs access to your location to provide accurate pickup and delivery services even in the background.</string>
 	<key>NSContactsUsageDescription</key>
-	<string>MetroDrop needs access to your contacts to let you share ride details with your friends.</string>
+	<string>ParcelRun needs access to your contacts to let you share ride details with your friends.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>MetroDrop needs access to your photo library to let you upload profile pictures or task proofs.</string>
+	<string>ParcelRun needs access to your photo library to let you upload profile pictures or task proofs.</string>
 </dict>
 </plist>

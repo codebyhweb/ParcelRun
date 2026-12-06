@@ -314,7 +314,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
           ),
           const SizedBox(height: 6),
           Text(
-            'How do you want to use MetroDrop?',
+            'How do you want to use ParcelRun?',
             style: GoogleFonts.plusJakartaSans(
               fontSize: 14,
               color: Colors.grey.shade500,

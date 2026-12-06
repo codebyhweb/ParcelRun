@@ -76,7 +76,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 _settingsItem(
                   Icons.info_outline_rounded,
                   'About Us',
-                  'Learn about MetroDrop',
+                  'Learn about ParcelRun',
                   onTap: () => Navigator.pushNamed(context, '/settings/about'),
                 ),
                 _settingsItem(

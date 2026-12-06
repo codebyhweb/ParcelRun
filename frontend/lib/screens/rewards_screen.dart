@@ -54,7 +54,7 @@ class _RewardsScreenState extends State<RewardsScreen> {
           onPressed: () => Navigator.pop(context),
         ),
         title: Text(
-          'MetroDrop Rewards',
+          'ParcelRun Rewards',
           style: GoogleFonts.plusJakartaSans(
             color: Colors.black87,
             fontWeight: FontWeight.w800,

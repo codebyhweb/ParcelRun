@@ -52,7 +52,7 @@ class WalletController extends Controller
             'reference' => $reference,
             'authorization_url' => 'https://checkout.paystack.com/mock-checkout-' . $reference,
             'amount' => $request->amount,
-            'email' => $user->email ?? $user->phone . '@metrodrop.com'
+            'email' => $user->email ?? $user->phone . '@parcelrun.example'
         ]);
     }
 

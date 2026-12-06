@@ -81,7 +81,7 @@ class _OfflineScreenState extends State<OfflineScreen> {
             ),
             const SizedBox(height: 15),
             Text(
-              'Your journey is paused. Please check your internet settings so we can continue your MetroDrop session.',
+              'Your journey is paused. Please check your internet settings so we can continue your ParcelRun session.',
               textAlign: TextAlign.center,
               style: GoogleFonts.plusJakartaSans(
                 fontSize: 15,

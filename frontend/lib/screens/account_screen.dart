@@ -389,7 +389,7 @@ class _AccountScreenState extends State<AccountScreen> {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'Log out of MetroDrop?',
+                'Log out of ParcelRun?',
                 style: GoogleFonts.plusJakartaSans(
                   fontSize: 20,
                   fontWeight: FontWeight.w800,

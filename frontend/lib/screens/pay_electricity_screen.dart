@@ -93,7 +93,7 @@ class _PayElectricityScreenState extends State<PayElectricityScreen> {
                     '₦${CurrencyFormatter.format(num.tryParse(amountText.toString()) ?? 0)}',
                   ),
                   const Divider(height: 20, color: Colors.white12),
-                  _detailRow('Payment Method', 'MetroDrop Wallet'),
+                  _detailRow('Payment Method', 'ParcelRun Wallet'),
                 ],
               ),
             ),
@@ -599,7 +599,7 @@ class _PayElectricityScreenState extends State<PayElectricityScreen> {
                         const SizedBox(height: 12),
                         _paymentOption(
                           'wallet',
-                          'MetroDrop Wallet',
+                          'ParcelRun Wallet',
                           Icons.account_balance_wallet_rounded,
                           _accent,
                         ),

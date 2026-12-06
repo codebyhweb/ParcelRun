@@ -5,7 +5,7 @@
 -keep class io.flutter.view.** { *; }
 -keep class io.flutter.** { *; }
 -keep class io.flutter.plugins.** { *; }
--keep class com.metrodrop.frontend.** { *; }
+-keep class com.parcelrun.frontend.** { *; }
 
 # Keep parcelable classes
 -keepclassmembers class * implements android.os.Parcelable {

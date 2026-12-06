@@ -1,4 +1,4 @@
-package com.metrodrop.frontend
+package com.parcelrun.frontend
 
 import io.flutter.embedding.android.FlutterActivity
 

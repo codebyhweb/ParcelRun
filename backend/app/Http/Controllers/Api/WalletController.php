@@ -58,14 +58,14 @@ class WalletController extends Controller
         $request->validate(['amount' => 'required|numeric|min:100']);
         $user = $request->user();
         $reference = 'MD-' . \Illuminate\Support\Str::random(10);
-        $email = $user->email ?? $user->phone . '@metrodrop.com';
+        $email = $user->email ?? $user->phone . '@parcelrun.example';
         
         $response = \Illuminate\Support\Facades\Http::withToken(env('PAYSTACK_SECRET_KEY'))
             ->post('https://api.paystack.co/transaction/initialize', [
                 'amount' => $request->amount * 100, // Paystack uses kobo
                 'email' => $email,
                 'reference' => $reference,
-                'callback_url' => 'https://metrodrop.codebyhweb.name.ng/paystack/callback'
+                'callback_url' => 'https://api.parcelrun.example/paystack/callback'
             ]);
 
         if ($response->successful() && $response['status'] == true) {

@@ -19,7 +19,7 @@ class _PaymentMethodsScreenState extends State<PaymentMethodsScreen> {
 
   final List<Map<String, dynamic>> _platforms = [
     {
-      'name': 'MetroDrop Wallet',
+      'name': 'ParcelRun Wallet',
       'icon': Icons.account_balance_wallet_rounded,
       'connected': true,
     },

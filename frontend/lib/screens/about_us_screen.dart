@@ -53,7 +53,7 @@ class AboutUsScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 16),
                   Text(
-                    'MetroDrop',
+                    'ParcelRun',
                     style: GoogleFonts.plusJakartaSans(
                       color: Colors.white,
                       fontSize: 28,
@@ -103,7 +103,7 @@ class AboutUsScreen extends StatelessWidget {
                     icon: Icons.info_outline_rounded,
                     title: 'Our Story',
                     body:
-                        'MetroDrop is a rapidly growing ride-hailing app, established in 2023 with the main objective of providing comfortable and safe rides across Nigeria.',
+                        'ParcelRun is a rapidly growing ride-hailing app, established in 2023 with the main objective of providing comfortable and safe rides across Nigeria.',
                   ),
                   _bodySection(
                     icon: Icons.expand_rounded,
@@ -149,7 +149,7 @@ class AboutUsScreen extends StatelessWidget {
 
                   Center(
                     child: Text(
-                      '© 2024 MetroDrop. All rights reserved.',
+                      '© 2024 ParcelRun. All rights reserved.',
                       style: GoogleFonts.plusJakartaSans(
                         fontSize: 12,
                         color: Colors.blueGrey[200],

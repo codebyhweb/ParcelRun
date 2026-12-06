@@ -4,7 +4,7 @@
 <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
     <div>
         <h1 class="text-2xl font-black text-secondary tracking-tight mb-2">Test SMS</h1>
-        <p class="text-gray-500 font-medium">Send a test OTP message to verify Strowallet SMS integration</p>
+        <p class="text-gray-500 font-medium">Send a test OTP message to verify SmsHub SMS integration</p>
     </div>
 </div>
 

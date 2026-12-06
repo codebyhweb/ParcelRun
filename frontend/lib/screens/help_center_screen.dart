@@ -89,7 +89,7 @@ class HelpCenterScreen extends StatelessWidget {
                       _contactCard(
                         icon: Icons.email_outlined,
                         title: 'Email',
-                        subtitle: 'support@metrodrop.ng',
+                        subtitle: 'support@parcelrun.ng',
                         color: const Color(0xFF00897B),
                       ),
                     ],

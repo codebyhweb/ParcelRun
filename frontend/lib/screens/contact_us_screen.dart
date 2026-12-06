@@ -87,7 +87,7 @@ class ContactUsScreen extends StatelessWidget {
 
             _contactCard(Icons.phone_in_talk, '+1 232 456 7789'),
             const SizedBox(height: 15),
-            _contactCard(Icons.email_outlined, 'help@metrodrop.com'),
+            _contactCard(Icons.email_outlined, 'help@parcelrun.example'),
           ],
         ),
       ),

@@ -74,24 +74,24 @@ class BillsController extends Controller
                 'status' => 'pending'
             ]);
 
-            // Call Strowallet API to purchase airtime
-            $publicKey = env('STROWALLET_PUBLIC_KEY', 'JghhtydjJhg');
+            // Call SmsHub API to purchase airtime
+            $publicKey = env('SMSHUB_PUBLIC_KEY', 'JghhtydjJhg');
             $serviceName = strtolower($request->provider);
-            // Map provider names to Strowallet format
+            // Map provider names to SmsHub format
             $serviceMap = ['mtn' => 'mtn', 'airtel' => 'airtel', 'glo' => 'glo', '9mobile' => 'etisalat'];
             $serviceName = $serviceMap[$serviceName] ?? $serviceName;
 
             try {
-                $strowalletRes = Http::post('https://strowallet.com/api/buyairtime/request/', [
+                $smshubRes = Http::post('https://smshub.com/api/buyairtime/request/', [
                     'public_key' => $publicKey,
                     'amount' => (string) $request->amount,
                     'phone' => $request->phone,
                     'service_name' => $serviceName,
                 ]);
 
-                $strowalletData = $strowalletRes->json();
+                $smshubData = $smshubRes->json();
 
-                if ($strowalletData['success'] ?? false) {
+                if ($smshubData['success'] ?? false) {
                     $bill->update(['status' => 'successful']);
                     return response()->json(['success' => true, 'message' => 'Airtime purchased successfully.', 'receipt' => $bill]);
                 } else {
@@ -99,8 +99,8 @@ class BillsController extends Controller
                     $wallet->balance += $request->amount;
                     $wallet->save();
                     $bill->update(['status' => 'failed']);
-                    $msg = $strowalletData['message'] ?? 'Airtime purchase failed via provider';
-                    Log::error("Strowallet airtime failed: $msg");
+                    $msg = $smshubData['message'] ?? 'Airtime purchase failed via provider';
+                    Log::error("SmsHub airtime failed: $msg");
                     return response()->json(['success' => false, 'message' => $msg], 400);
                 }
             } catch (\Exception $e) {
@@ -108,7 +108,7 @@ class BillsController extends Controller
                 $wallet->balance += $request->amount;
                 $wallet->save();
                 $bill->update(['status' => 'failed']);
-                Log::error("Strowallet airtime exception: " . $e->getMessage());
+                Log::error("SmsHub airtime exception: " . $e->getMessage());
                 return response()->json(['success' => false, 'message' => 'Airtime service unavailable. Please try again.'], 500);
             }
         });
@@ -118,12 +118,12 @@ class BillsController extends Controller
     {
         $request->validate(['provider' => 'required|string']);
 
-        $publicKey = env('STROWALLET_PUBLIC_KEY', 'JghhtydjJhg');
+        $publicKey = env('SMSHUB_PUBLIC_KEY', 'JghhtydjJhg');
         $serviceMap = ['mtn' => 'mtn-data', 'airtel' => 'airtel-data', 'glo' => 'glo-data', '9mobile' => 'etisalat-data'];
         $serviceName = $serviceMap[strtolower($request->provider)] ?? strtolower($request->provider) . '-data';
 
         try {
-            $response = Http::get('https://strowallet.com/api/buydata/plans/', [
+            $response = Http::get('https://smshub.com/api/buydata/plans/', [
                 'public_key' => $publicKey,
                 'service_name' => $serviceName,
             ]);
@@ -140,7 +140,7 @@ class BillsController extends Controller
 
             return response()->json(['success' => false, 'message' => 'No plans found'], 400);
         } catch (\Exception $e) {
-            Log::error("Strowallet data plans error: " . $e->getMessage());
+            Log::error("SmsHub data plans error: " . $e->getMessage());
             return response()->json(['success' => false, 'message' => 'Failed to fetch data plans'], 500);
         }
     }
@@ -179,15 +179,15 @@ class BillsController extends Controller
 
             $reference = 'BILL-DATA-' . uniqid();
 
-            // Call Strowallet API to purchase data
-            $publicKey = env('STROWALLET_PUBLIC_KEY', 'JghhtydjJhg');
+            // Call SmsHub API to purchase data
+            $publicKey = env('SMSHUB_PUBLIC_KEY', 'JghhtydjJhg');
             $serviceMap = ['mtn' => 'mtn-data', 'airtel' => 'airtel-data', 'glo' => 'glo-data', '9mobile' => 'etisalat-data'];
             $serviceName = $serviceMap[strtolower($request->provider)] ?? strtolower($request->provider) . '-data';
             $serviceId = $request->service_id ?? $serviceName;
             $variationCode = $request->variation_code ?? '';
 
             try {
-                $strowalletRes = Http::post('https://strowallet.com/api/buydata/request/', [
+                $smshubRes = Http::post('https://smshub.com/api/buydata/request/', [
                     'public_key' => $publicKey,
                     'amount' => (string) $request->amount,
                     'phone' => $request->phone,
@@ -196,9 +196,9 @@ class BillsController extends Controller
                     'variation_code' => $variationCode,
                 ]);
 
-                $strowalletData = $strowalletRes->json();
+                $smshubData = $smshubRes->json();
 
-                if ($strowalletData['success'] ?? false) {
+                if ($smshubData['success'] ?? false) {
                     Transaction::create([
                         'user_id' => $user->id,
                         'type' => 'debit',
@@ -224,14 +224,14 @@ class BillsController extends Controller
                 } else {
                     $wallet->balance += $request->amount;
                     $wallet->save();
-                    $msg = $strowalletData['message'] ?? 'Data purchase failed via provider';
-                    Log::error("Strowallet data failed: $msg");
+                    $msg = $smshubData['message'] ?? 'Data purchase failed via provider';
+                    Log::error("SmsHub data failed: $msg");
                     return response()->json(['success' => false, 'message' => $msg], 400);
                 }
             } catch (\Exception $e) {
                 $wallet->balance += $request->amount;
                 $wallet->save();
-                Log::error("Strowallet data exception: " . $e->getMessage());
+                Log::error("SmsHub data exception: " . $e->getMessage());
                 return response()->json(['success' => false, 'message' => 'Data service unavailable. Please try again.'], 500);
             }
         });

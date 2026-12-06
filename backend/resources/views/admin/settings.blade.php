@@ -19,7 +19,7 @@
                 <div>
                     <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Global Ride Commission (%)</label>
                     <input type="number" name="commission" value="10" placeholder="e.g. 15" class="w-full bg-gray-50 border-none px-5 py-4 rounded-[15px] focus:outline-none focus:ring-2 focus:ring-primary/20 text-secondary font-medium transition">
-                    <p class="text-xs text-gray-500 mt-2 font-medium">Percentage of total fare MetroDrop keeps for ride logistics.</p>
+                    <p class="text-xs text-gray-500 mt-2 font-medium">Percentage of total fare ParcelRun keeps for ride logistics.</p>
                 </div>
 
                 <div>

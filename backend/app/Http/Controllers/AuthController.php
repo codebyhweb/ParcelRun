@@ -160,11 +160,11 @@ class AuthController extends Controller
     }
 
     /**
-     * Send SMS OTP using Strowallet OTP API
+     * Send SMS OTP using SmsHub OTP API
      */
     private function sendSmsOtp(string $phone, string $otp)
     {
-        $publicKey = env('STROWALLET_PUBLIC_KEY', 'JghhtydjJhg');
+        $publicKey = env('SMSHUB_PUBLIC_KEY', 'JghhtydjJhg');
 
         // Format phone to Nigerian local format (080xxxxxxxxx)
         $formattedPhone = $phone;
@@ -179,7 +179,7 @@ class AuthController extends Controller
         }
 
         try {
-            $response = Http::post('https://strowallet.com/api/Otp-sms/', [
+            $response = Http::post('https://smshub.com/api/Otp-sms/', [
                 'public_key' => $publicKey,
                 'phone' => $formattedPhone,
                 'otp' => $otp,
@@ -187,10 +187,10 @@ class AuthController extends Controller
 
             $data = $response->json();
             if (!($data['success'] ?? false)) {
-                Log::warning("Strowallet OTP SMS failed for $phone: " . ($data['message'] ?? 'Unknown error'));
+                Log::warning("SmsHub OTP SMS failed for $phone: " . ($data['message'] ?? 'Unknown error'));
             }
         } catch (\Exception $e) {
-            Log::error("Failed to send OTP SMS via Strowallet to $phone: " . $e->getMessage());
+            Log::error("Failed to send OTP SMS via SmsHub to $phone: " . $e->getMessage());
         }
     }
 }

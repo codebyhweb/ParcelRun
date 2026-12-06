@@ -14,7 +14,7 @@ class ApiService {
   ApiService._internal() {
     _dio = Dio(
       BaseOptions(
-        baseUrl: 'https://metrodrop.codebyhweb.name.ng/api/v1',
+        baseUrl: 'https://api.parcelrun.example/api/v1',
         connectTimeout: const Duration(seconds: 90),
         receiveTimeout: const Duration(seconds: 90),
         headers: {
@@ -536,7 +536,7 @@ class ApiService {
         'limit': 10,
         'countrycodes': 'ng',
       },
-      options: Options(headers: {'User-Agent': 'MetroDrop/1.0'}),
+      options: Options(headers: {'User-Agent': 'ParcelRun/1.0'}),
     );
   }
 
@@ -549,7 +549,7 @@ class ApiService {
         'format': 'json',
         'countrycodes': 'ng',
       },
-      options: Options(headers: {'User-Agent': 'MetroDrop/1.0'}),
+      options: Options(headers: {'User-Agent': 'ParcelRun/1.0'}),
     );
   }
 

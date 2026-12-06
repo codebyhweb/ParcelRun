@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MetroDrop - @yield('title', 'Your Journey, Your Car, Your Way!')</title>
+    <title>ParcelRun - @yield('title', 'Your Journey, Your Car, Your Way!')</title>
     <!-- Use Google Fonts: Plus Jakarta Sans -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -41,7 +41,7 @@
         <div class="flex items-center space-x-2">
             <!-- Bolt-like logo style (just text for now) -->
             <a href="/" class="text-3xl font-bold tracking-tight text-white hover:opacity-80 transition">
-                MetroDrop
+                ParcelRun
             </a>
         </div>
 
@@ -68,7 +68,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 mb-16">
                 <div class="lg:col-span-2">
                     <div class="flex items-center space-x-2 mb-6">
-                        <span class="text-3xl font-black text-white tracking-tight">MetroDrop</span>
+                        <span class="text-3xl font-black text-white tracking-tight">ParcelRun</span>
                     </div>
                     <p class="text-gray-400 leading-relaxed pr-10">Drive the Experience: Your Journey, Your Car, Your Way! Premium ride booking and interstate travel service across the country.</p>
                 </div>
@@ -102,14 +102,14 @@
                     </div>
                     <h5 class="font-bold text-white mb-4 text-lg">Contact</h5>
                     <ul class="space-y-2 text-gray-400 font-medium text-sm">
-                        <li>hello@metrodrop.com</li>
+                        <li>hello@parcelrun.example</li>
                         <li>+1 (555) 123-4567</li>
                     </ul>
                 </div>
             </div>
 
             <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm font-medium text-gray-500">
-                <p>&copy; 2026 MetroDrop. All Rights Reserved.</p>
+                <p>&copy; 2026 ParcelRun. All Rights Reserved.</p>
                 <div class="flex space-x-6 mt-4 md:mt-0">
                     <a href="/terms" class="hover:text-primary transition">Terms of Service</a>
                     <a href="/privacy" class="hover:text-primary transition">Privacy Policy</a>
@@ -120,7 +120,7 @@
     <div id="sidebar-overlay" class="fixed inset-0 bg-black/60 z-[60] hidden opacity-0 transition-opacity duration-300"></div>
     <div id="sidebar" class="fixed top-0 right-0 h-full w-80 bg-secondary z-[70] transform translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
         <div class="p-6 flex justify-between items-center border-b border-white/10">
-            <span class="text-2xl font-black text-white tracking-tight">MetroDrop</span>
+            <span class="text-2xl font-black text-white tracking-tight">ParcelRun</span>
             <button id="close-btn" class="text-gray-400 hover:text-white transition cursor-pointer">
                 <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>

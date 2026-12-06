@@ -19,7 +19,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     {
       'title': 'Move Around With Ease',
       'description':
-          'Book fast, safe, and reliable rides anytime. MetroDrop connects you to nearby destinations with just a few taps.',
+          'Book fast, safe, and reliable rides anytime. ParcelRun connects you to nearby destinations with just a few taps.',
       'icon': Icons.directions_car_rounded,
     },
     {
@@ -31,7 +31,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     {
       'title': 'Earn While You Drive',
       'description':
-          'Join MetroDrop as a driver, accept trips, manage your schedule, and grow your income on your terms.',
+          'Join ParcelRun as a driver, accept trips, manage your schedule, and grow your income on your terms.',
       'icon': Icons.work_history_rounded,
     },
     {

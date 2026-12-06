@@ -150,7 +150,7 @@ class _DriverTripSummaryScreenState extends State<DriverTripSummaryScreen>
                                     child: Divider(color: Colors.black12),
                                   ),
                                   _buildRow(
-                                    'MetroDrop Fee (15%)',
+                                    'ParcelRun Fee (15%)',
                                     '-₦${CurrencyFormatter.format(num.tryParse(fee.toString()) ?? 0)}',
                                     color: Colors.red[400]!,
                                   ),

@@ -171,7 +171,7 @@ class _PackagesScreenState extends State<PackagesScreen> {
                   const SizedBox(height: 16),
                   _paymentOption(
                     'wallet',
-                    'MetroDrop Wallet',
+                    'ParcelRun Wallet',
                     Icons.account_balance_wallet,
                     _accent,
                   ),

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MetroDrop - Admin Portal</title>
+    <title>ParcelRun - Admin Portal</title>
     <!-- Use Google Fonts: Plus Jakarta Sans -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -135,7 +135,7 @@
     <!-- Sidebar -->
     <aside id="admin-sidebar" x-data="{ activeMenu: '{{ request()->routeIs('admin.riders.*') ? 'riders' : (request()->routeIs('admin.drivers.*') ? 'drivers' : '') }}' }" class="w-[280px] bg-secondary text-white h-screen fixed -left-[280px] lg:left-0 top-0 overflow-y-auto flex flex-col z-50 shadow-2xl transition-all duration-300">
         <div class="p-3">
-            <div class="text-3xl font-black text-white tracking-tight mb-10 lg:mb-12">MetroDrop<span class="text-primary text-4xl leading-none">.</span></div>
+            <div class="text-3xl font-black text-white tracking-tight mb-10 lg:mb-12">ParcelRun<span class="text-primary text-4xl leading-none">.</span></div>
 
             <div class="mb-8 mt-10 lg:mt-0">
                 <span class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-4 block pl-4">Core</span>

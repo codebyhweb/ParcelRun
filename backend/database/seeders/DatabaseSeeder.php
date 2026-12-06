@@ -17,7 +17,7 @@ class DatabaseSeeder extends Seeder
     {
         // 1. Seed Admin
         \App\Models\Admin::updateOrCreate(
-            ['email' => 'admin@metrodrop.com'],
+            ['email' => 'admin@parcelrun.example'],
             [
                 'name' => 'Super Admin',
                 'password' => 'admin123', // Admin model casts this to hashed
@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
 
         // 3. Seed Default Settings
         $settings = [
-            ['key' => 'app_name', 'value' => 'MetroDrop'],
+            ['key' => 'app_name', 'value' => 'ParcelRun'],
             ['key' => 'base_fare', 'value' => '500'],
             ['key' => 'cost_per_km', 'value' => '100'],
             ['key' => 'commission_rate', 'value' => '20'],

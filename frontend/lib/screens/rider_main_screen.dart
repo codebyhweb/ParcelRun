@@ -146,7 +146,7 @@ class _RiderMainScreenState extends State<RiderMainScreen> {
                 Text(
                   _profileData != null
                       ? "${_profileData!['first_name']} ${_profileData!['last_name']}"
-                      : "MetroDropper",
+                      : "ParcelRunper",
                   style: GoogleFonts.plusJakartaSans(
                     color: Colors.white,
                     fontSize: 18,

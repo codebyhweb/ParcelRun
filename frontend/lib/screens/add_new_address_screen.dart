@@ -108,7 +108,7 @@ class _AddNewAddressScreenState extends State<AddNewAddressScreen> {
                       urlTemplate:
                           'https://mt{s}.google.com/vt/lyrs=m&hl=en&gl=NG&x={x}&y={y}&z={z}',
                       subdomains: const ['0', '1', '2', '3'],
-                      userAgentPackageName: 'com.metrodrop.app',
+                      userAgentPackageName: 'com.parcelrun.app',
                     ),
                     MarkerLayer(
                       markers: [

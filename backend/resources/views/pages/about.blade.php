@@ -6,7 +6,7 @@
     <section class="relative pt-40 pb-32 bg-secondary text-white">
         <div class="container mx-auto px-6 max-w-6xl text-center">
             <h1 class="text-5xl md:text-7xl font-black mb-6">About Us</h1>
-            <p class="text-xl text-gray-400 max-w-2xl mx-auto">Learn more about MetroDrop and how we provide the best experience for our customers.</p>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto">Learn more about ParcelRun and how we provide the best experience for our customers.</p>
         </div>
     </section>
 

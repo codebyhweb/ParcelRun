@@ -13,13 +13,13 @@
     <div class="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
         <div class="max-w-2xl text-left pt-12">
             <h1 class="text-5xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 tracking-tight drop-shadow-lg">
-                MetroDrop is coming<br>for everyone
+                ParcelRun is coming<br>for everyone
             </h1>
             <p class="text-lg md:text-xl text-gray-200 mb-10 font-medium leading-relaxed drop-shadow-md">
-                MetroDrop is partnering with the best drivers to bring you the most reliable ride and interstate travel experience across the country.
+                ParcelRun is partnering with the best drivers to bring you the most reliable ride and interstate travel experience across the country.
             </p>
             <a href="/admin/login" class="inline-block bg-primary text-white px-8 py-3.5 rounded-[15px] font-bold text-lg hover:bg-orange-600 transition duration-300 shadow-xl hover:-translate-y-1">
-                Get MetroDrop
+                Get ParcelRun
             </a>
         </div>
     </div>
@@ -167,7 +167,7 @@
                     <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                 </svg>
                 <p class="text-gray-600 text-lg leading-relaxed mb-10 relative z-10 pt-4 font-medium italic">
-                    "MetroDrop made exploring the city stress-free. The compact car was perfect for navigating tight streets, and the fuel efficiency saved me money. Excellent service, and the return was a snap. Two thumbs up!"
+                    "ParcelRun made exploring the city stress-free. The compact car was perfect for navigating tight streets, and the fuel efficiency saved me money. Excellent service, and the return was a snap. Two thumbs up!"
                 </p>
                 <div class="flex items-center space-x-4 border-t border-gray-100 pt-8">
                     <div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-white text-2xl font-bold shadow-lg">S</div>
@@ -203,7 +203,7 @@
             <div class="absolute inset-0 bg-gradient-to-r from-secondary via-secondary/80 to-transparent md:hidden"></div>
 
             <div class="md:w-1/2 relative z-20 text-white mb-12 md:mb-0">
-                <h2 class="text-4xl md:text-5xl font-black mb-6 leading-tight">Download MetroDrop<br>for <span class="text-white drop-shadow-md underline decoration-primary decoration-8 underline-offset-8">FREE</span></h2>
+                <h2 class="text-4xl md:text-5xl font-black mb-6 leading-tight">Download ParcelRun<br>for <span class="text-white drop-shadow-md underline decoration-primary decoration-8 underline-offset-8">FREE</span></h2>
                 <p class="text-gray-300 mb-10 text-lg">For faster, easier booking and exclusive deals directly from your hand.</p>
                 <div class="flex gap-2 sm:gap-4 w-full sm:w-auto">
                     <button class="flex-1 sm:flex-none bg-white text-secondary px-2 sm:px-8 py-3 sm:py-4 rounded-[15px] font-bold flex items-center justify-center space-x-2 sm:space-x-3 hover:bg-gray-100 transition shadow-lg hover:-translate-y-1 text-xs sm:text-base">

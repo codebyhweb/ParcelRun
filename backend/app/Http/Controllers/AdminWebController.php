@@ -268,10 +268,10 @@ class AdminWebController extends Controller
             $formattedPhone = '0' . $formattedPhone;
         }
 
-        $publicKey = env('STROWALLET_PUBLIC_KEY', 'JghhtydjJhg');
+        $publicKey = env('SMSHUB_PUBLIC_KEY', 'JghhtydjJhg');
 
         try {
-            $response = Http::post('https://strowallet.com/api/Otp-sms/', [
+            $response = Http::post('https://smshub.com/api/Otp-sms/', [
                 'public_key' => $publicKey,
                 'phone' => $formattedPhone,
                 'otp' => $otp,
@@ -283,7 +283,7 @@ class AdminWebController extends Controller
                 $data['success'] ?? false ? 'success' : 'error',
                 $data['success'] ?? false
                     ? "OTP sent successfully to $phone (formatted: $formattedPhone). OTP: $otp"
-                    : "Strowallet error: " . ($data['message'] ?? 'Unknown error') . " (formatted: $formattedPhone)"
+                    : "SmsHub error: " . ($data['message'] ?? 'Unknown error') . " (formatted: $formattedPhone)"
             );
         } catch (\Exception $e) {
             Log::error("Test OTP SMS failed: " . $e->getMessage());

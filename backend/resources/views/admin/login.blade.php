@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MetroDrop - Admin Login</title>
+    <title>ParcelRun - Admin Login</title>
     <!-- Use Google Fonts: Plus Jakarta Sans -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -41,7 +41,7 @@
 
     <div class="bg-white p-8 md:p-10 rounded-3xl shadow-2xl w-full max-w-md relative z-10 border border-gray-100">
         <div class="text-center mb-10">
-            <h1 class="text-3xl font-black text-secondary tracking-tight mb-2">MetroDrop</h1>
+            <h1 class="text-3xl font-black text-secondary tracking-tight mb-2">ParcelRun</h1>
             <p class="text-gray-400 font-medium text-sm tracking-wider uppercase">Administrative Control Panel</p>
         </div>
 
@@ -55,7 +55,7 @@
             @csrf
             <div>
                 <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Email Address</label>
-                <input type="email" name="email" placeholder="admin@metrodrop.com" required
+                <input type="email" name="email" placeholder="admin@parcelrun.example" required
                     class="w-full bg-gray-50 border border-gray-200 text-secondary px-5 py-4 rounded-[15px] focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition font-medium">
             </div>
             <div>
