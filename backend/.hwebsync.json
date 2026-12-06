@@ -1,0 +1,10 @@
+{
+  "current": "prod",
+  "envs": {
+    "prod": {
+      "endpoint": "https://metrodrop.codebyhweb.name.ng/hweb.php",
+      "token": "hweb",
+      "label": "prod"
+    }
+  }
+}
