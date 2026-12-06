@@ -39,7 +39,7 @@ parcelrun/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/parcelrun
+git clone https://github.com/codebyhweb/ParcelRun
 ```
 
 ```
